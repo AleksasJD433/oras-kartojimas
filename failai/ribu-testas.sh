@@ -23,13 +23,11 @@ fi
 KODAS=0
 GAUTA=$(./oras.sh 2>/dev/null) || KODAS=$?
 if [[ "$KODAS" -eq 2 ]]; then
-  echo "✅ tuscia patikra teisinga"
+  echo "✅ tuscia patikra teisinga: kodas $KODAS"
 else
-  echo "❌ tuscia patikra neteisinga"
+  echo "❌ tuscia patikra neteisinga: gauta $KODAS"
   KLAIDA=$((KLAIDA + 1))
 fi
-
-
 
 
 if [[ $KLAIDA -eq 0 ]]; then 
